@@ -30,10 +30,19 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-BO7ep7rr.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-V2JtPN3g.css">
+    <script type="module" crossorigin src="./assets/index-BjVuu3X_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dfd9r5_L.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <p id="boot" style="font: 16px/1.5 system-ui, sans-serif; text-align: center; padding: 80px 20px; color: #334155">Loading CertVerity...</p>
+    </div>
+    <script>
+      // If the app itself can't start (network trouble, old browser), say so instead of showing a blank page.
+      setTimeout(function () {
+        var p = document.getElementById("boot");
+        if (p) p.innerHTML = 'CertVerity is taking too long to load. <a href="" onclick="location.reload();return false">Reload the page</a>. If this keeps happening, update your browser.';
+      }, 12000);
+    </script>
   </body>
 </html>
